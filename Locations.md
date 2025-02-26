@@ -8,7 +8,7 @@ Lively plains filled with different kinds of plants, algae and moss
 
 ## 3. Hadal zone
 
-Lightless bottom of the river filled with remains of creatures
+Lightless bottom of the river filled with remains of creatures. Constant snowfall of small organic remain particles. 
 
 ## 4. Flesh cave
 
