@@ -10,7 +10,6 @@ use a shield or destroy them
 use a song that makes hidden enemies visible
 3. Strong water current
 
-4.Silver rain (or any other dangerous stuff)
  
 
 ## 2. Garden
