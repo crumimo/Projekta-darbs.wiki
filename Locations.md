@@ -5,10 +5,14 @@ Starting location. Silvery-white trees growing upside down, sometimes covered in
 ### Ideas for interactions:
 
 1. Silver plants: swimming through them can kill you.  
-use a shield or destroy them
+Use a shield or destroy them
 2. Hidden enemies in leaves of trees.
-use a song that makes hidden enemies visible
+Use a song that makes hidden enemies visible
 3. Strong water current
+Use a song that makes mermaid move faster
+4.Silver rain
+Use a song to summon a shield and hold it above mermaid. 
+5. 
 
  
 
