@@ -17,6 +17,10 @@ Player can create 3 word combinations out of:
 Player can create 2 word combination and if want or can, add additional 3rd word.
 (similar to version 2)
 
+### 4.
+
+Words as collectibles. Each location has different plants, creatures or objects, from which player can collect words. After making a combination, used words dissapear.
+
 
 ###  heart + scales = healing
 restore some health. can be used again after cooldown
