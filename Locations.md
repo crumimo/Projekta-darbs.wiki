@@ -14,7 +14,7 @@ Use a song that makes mermaid move faster
 Use a song to summon a shield and hold it above mermaid. 
 5. 
 
-### words that can be found
+### words that can be found in this area
 
 1.Silver
 
@@ -31,10 +31,41 @@ Use a song to summon a shield and hold it above mermaid.
 
 Lively plains filled with different kinds of plants, algae and moss
 
+### words that can be found in this area
+
+1.Heart
+
+2.Flow
+
+3.
+
+4.
+
+
 ## 3. Hadal zone
 
 Lightless bottom of the river filled with remains of creatures. Constant snowfall of small organic remain particles. 
 
+### words that can be found in this area
+
+1.Void
+
+2.
+
+3.
+
+4.
+
 ## 4. Flesh cave
 
-Insides of giant creature
+Insides of a giant creature
+
+### words that can be found in this area
+
+1.
+
+2.
+
+3.
+
+4.
