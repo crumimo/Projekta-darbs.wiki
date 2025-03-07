@@ -24,7 +24,12 @@ Use a song to summon a shield and hold it above mermaid.
 
 4.
 
-
+//
+Mist - symbolizes secrecy and mystery.
+Lull - associated with lulling, calming.
+Thorn - symbolizes dangerous plants.
+Drift - Appropriate for the mechanics of interacting with water.
+//
  
 
 ## 2. Garden
