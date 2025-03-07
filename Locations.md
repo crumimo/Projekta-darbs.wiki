@@ -24,12 +24,7 @@ Use a song to summon a shield and hold it above mermaid.
 
 4.
 
-//
-Mist - symbolizes secrecy and mystery.
-Lull - associated with lulling, calming.
-Thorn - symbolizes dangerous plants.
-Drift - Appropriate for the mechanics of interacting with water.
-//
+//Mist, Lull, Thorn, Drift//
  
 
 ## 2. Garden
@@ -45,7 +40,7 @@ Lively plains filled with different kinds of plants, algae and moss
 3.Calm
 
 4.
-
+//Vine, Dew, Gust, Bloom//
 
 ## 3. Hadal zone
 
@@ -60,6 +55,7 @@ Lightless bottom of the river filled with remains of creatures. Constant snowfal
 3.
 
 4.
+//Abyss, Silt, Shade//
 
 ## 4. Flesh cave
 
@@ -74,3 +70,4 @@ Insides of a giant creature
 3.
 
 4.
+//Glow, Spore, Pulse, Sap//
