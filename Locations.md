@@ -16,14 +16,6 @@ Use a song to summon a shield and hold it above mermaid.
 
 ### words that can be found in this area
 
-1.Silver
-
-2.Whisper
-
-3.
-
-4.
-
 //Mist, Lull, Thorn, Drift//
  
 
@@ -33,13 +25,6 @@ Lively plains filled with different kinds of plants, algae and moss
 
 ### words that can be found in this area
 
-1.Heart
-
-2.Flow
-
-3.Calm
-
-4.
 //Vine, Dew, Gust, Bloom//
 
 ## 3. Hadal zone
@@ -50,12 +35,7 @@ Lightless bottom of the river filled with remains of creatures. Constant snowfal
 
 1.Void
 
-2.
-
-3.
-
-4.
-//Abyss, Silt, Shade//
+//Abyss, Silt, Shade, Bones//
 
 ## 4. Flesh cave
 
@@ -63,11 +43,4 @@ Insides of a giant creature
 
 ### words that can be found in this area
 
-1.
-
-2.
-
-3.
-
-4.
 //Glow, Spore, Pulse, Sap//
