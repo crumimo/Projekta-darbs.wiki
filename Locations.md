@@ -17,7 +17,25 @@ Use a song to summon a shield and hold it above mermaid.
 ### words that can be found in this area
 
 //Mist, Lull, Thorn, Drift//
- 
+### Combinations 
+* Lull + Mist → Slumber Veil.
+Puts enemies to sleep within its radius, allowing the player to pass unnoticed.
+
+* Drift + Mist → Ethereal Fade.
+Makes the character invisible to enemies for a few seconds.
+
+* Thorn + Drift → Bramble Ring.
+Creates a ring of thorns that destroys obstacles and kills enemies.
+
+* Lull + Drift → Whispering Wind.
+Allows the player to start a dialogue with NPCs.
+If used near an enemy, they immediately notice and kill the player.
+
+* Mist + Thorn → Erosion Touch.
+Destroys fragile obstacles, such as vines that cannot be removed with thorns.
+
+* Lull + Thorn → Echoing Roots.
+Allows the player to communicate with other creatures.
 
 ## 2. Garden
 
