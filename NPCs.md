@@ -14,6 +14,7 @@ Resident of hunter village. She can give some tips about taking down enemies, or
 The queen of hadal zone
 
 6.Albina
+
 An expert in songwriting and magic, knows a lot about meaning of words
 
 ...
