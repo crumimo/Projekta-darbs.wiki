@@ -55,10 +55,20 @@ Lightless bottom of the river filled with remains of creatures. Constant snowfal
 
 //Abyss, Silt, Shade, Bones//
 
-## 4. Flesh cave
+## 4. 
+
+Option one : Flesh cave
 
 Insides of a giant creature
 
 ### words that can be found in this area
 
 //Glow, Spore, Pulse, Sap//
+
+Option two : Underwater palace
+
+Ruins of underwater civilization. Full of different traps
+
+### words that can be found in this area
+
+//Memory, Stone, Royalty, Curse//
