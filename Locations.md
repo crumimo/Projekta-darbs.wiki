@@ -2,7 +2,7 @@
 
 Starting location. Silvery-white trees growing upside down, sometimes covered in black growths 
 
-### Ideas for interactions:
+Ideas for interactions:
 
 1. Silver plants: swimming through them can kill you.  
 Use a shield or destroy them
