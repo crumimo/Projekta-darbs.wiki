@@ -14,10 +14,10 @@ Use a song that makes mermaid move faster
 Use a song to summon a shield and hold it above mermaid. 
 5. 
 
-### words that can be found in this area
+words that can be found in this area
 
 //Mist, Lull, Thorn, Drift//
-### Combinations 
+Combinations 
 * Lull + Mist → Slumber Veil.
 Puts enemies to sleep within its radius, allowing the player to pass unnoticed.
 
@@ -41,7 +41,7 @@ Allows the player to communicate with other creatures.
 
 Lively plains filled with different kinds of plants, algae and moss
 
-### words that can be found in this area
+words that can be found in this area
 
 //Vine, Dew, Gust, Bloom//
 
@@ -49,7 +49,7 @@ Lively plains filled with different kinds of plants, algae and moss
 
 Lightless bottom of the river filled with remains of creatures. Constant snowfall of small organic remain particles. 
 
-### words that can be found in this area
+words that can be found in this area
 
 1.Void
 
@@ -57,18 +57,18 @@ Lightless bottom of the river filled with remains of creatures. Constant snowfal
 
 ## 4. 
 
-Option one : Flesh cave
+### Option one : Flesh cave
 
 Insides of a giant creature
 
-### words that can be found in this area
+words that can be found in this area
 
 //Glow, Spore, Pulse, Sap//
 
-Option two : Underwater palace
+### Option two : Underwater palace
 
 Ruins of underwater civilization. Full of different traps
 
-### words that can be found in this area
+words that can be found in this area
 
 //Memory, Stone, Royalty, Curse//
