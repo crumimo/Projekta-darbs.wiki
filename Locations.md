@@ -45,12 +45,12 @@ words that can be found in this area
 
 //Vine, Dew, Gust, Bloom//
 
-Bloom + Gust = talk with NPC
-Bloom + Vine = accelerates growth of different plants*
-Bloom + Dew = grows a shield around player
-Gust + Vine = 
-Vine + Dew = 
-Dew + Gust = accelerates player movement
+* Bloom + Gust = talk with NPC
+* Bloom + Vine = accelerates growth of different plants*
+* Bloom + Dew = grows a shield around player
+* Gust + Vine = 
+* Vine + Dew = 
+* Dew + Gust = accelerates player movement
 
 
 ## 3. Hadal zone
@@ -61,12 +61,12 @@ words that can be found in this area
 
 //Abyss, Teeth, Wisp, Paralysis//
 
-Abyss + Teeth = player turns into bloodthirsty animal, during transformation can kill any enemy by touch
-Abyss + Wisp = creates weak light around player
-Abyss + Paralysis =
-Teeth + Wisp = talk with NPC
-Teeth + Paralysis = 
-Wisp + Paralysis = flashbang that stuns or scares all enemies around player(large radius)
+* Abyss + Teeth = player turns into bloodthirsty animal, during transformation can kill any enemy by touch
+* Abyss + Wisp = creates weak light around player
+* Abyss + Paralysis =
+* Teeth + Wisp = talk with NPC
+* Teeth + Paralysis = 
+* Wisp + Paralysis = flashbang that stuns or scares all enemies around player(large radius)
 
 ## 4. 
 
@@ -86,9 +86,9 @@ words that can be found in this area
 
 //Memory, Marble, Royalty, Curse//
 
-memory + curse =
-memory + marble =
-memory + royalty =
-marble + royalty =
-marble + curse =
-royalty + curse =
+* memory + curse =
+* memory + marble =
+* memory + royalty =
+* marble + royalty =
+* marble + curse =
+* royalty + curse =
