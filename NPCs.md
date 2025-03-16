@@ -22,4 +22,6 @@ The queen of hadal zone
 
 An expert in songwriting and magic, knows a lot about meaning of words
 
-...
+### 7.Vekh
+
+Small salamander like creature living in seashell house, hidden in silver forest. 
