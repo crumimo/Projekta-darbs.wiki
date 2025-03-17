@@ -47,7 +47,7 @@ words that can be found in this area
 
 * Bloom + Gust = talk with NPC
 * Bloom + Vine = accelerates growth of different plants*
-* Bloom + Dew = grows a shield around player
+* Bloom + Dew = grows a shield around player. The shield could cover the character from the enemy. With it, the enemy can't see him.
 * Gust + Vine = 
 * Vine + Dew = 
 * Dew + Gust = accelerates player movement
