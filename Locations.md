@@ -68,18 +68,7 @@ words that can be found in this area
 * Teeth + Paralysis = 
 * Wisp + Paralysis = flashbang that stuns or scares all enemies around player(large radius)
 
-## 4. 
-
-### Option one : Flesh cave
-
-Insides of a giant creature
-
-words that can be found in this area
-
-//Glow, Spore, Pulse, Sap//
-
-### Option two : Underwater palace
-👌=)
+## 4. Underwater Palace
 
 Ruins of underwater civilization. Full of different traps
 
@@ -93,3 +82,14 @@ words that can be found in this area
 * marble + royalty =
 * marble + curse =
 * royalty + curse =
+
+### Previous option : Flesh cave
+
+Insides of a giant creature
+
+words that can be found in this area
+
+//Glow, Spore, Pulse, Sap//
+
+👌=)
+^^
