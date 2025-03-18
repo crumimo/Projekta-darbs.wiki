@@ -1,3 +1,5 @@
+*To give player more motivation to explore this world, there could be a main quest player has to complete*
+
 After unknown events, main character find herself outside of her homeland and gets lost in dangerous and long forgotten lands. 
 
 In Silver Forest she meets Maya, a wounded resident from her homeland. She tells that in order to get back home, main character has to open locked gates with a special key (or come up with something more abstract), that has been shattered into three parts. Maya gives main character the first part, since she doesn't need it anymore.
