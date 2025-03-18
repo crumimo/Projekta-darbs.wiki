@@ -43,7 +43,7 @@ Lively plains filled with different kinds of plants, algae and moss
 
 words that can be found in this area
 
-//Vine, Dew, Gust, Bloom//
+//Vine, Dew, Gust or Impulse, Bloom//
 
 * Bloom + Gust = talk with NPC
 * Bloom + Vine = accelerates growth of different plants*
