@@ -17,6 +17,11 @@ Use a song to summon a shield and hold it above mermaid.
 words that can be found in this area
 
 //Mist, Lull, Thorn, Drift//
+
+Mist and Thorn are regular pick ups
+Lull can sometimes be collected by opening sea shells
+Drift can be collected by using invisibility or sleep effect on hiding fish
+
 Combinations 
 * Lull + Mist → Slumber Veil.
 Puts enemies to sleep within its radius, allowing the player to pass unnoticed.
