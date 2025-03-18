@@ -5,7 +5,7 @@ Teaches player about basics of gameplay
 
 ### 2. Maja 
 
-Only mermaid living in silver forest, it seems like she's protecting someone. 
+Only mermaid living in silver forest, it seems like she's still protecting someone, whose lifeless corpse sits next to her.
 
 ### 3. Vekh
 
