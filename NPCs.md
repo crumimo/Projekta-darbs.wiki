@@ -5,7 +5,7 @@ Teaches player about basics of gameplay
 
 ### 2. Maja 
 
-Only mermaid living in silver forest, it seems like she's protecting something. 
+Only mermaid living in silver forest, it seems like she's protecting someone. 
 
 ### 3.Vekh
 
@@ -25,7 +25,7 @@ An expert in songwriting and magic, knows a lot about meaning of words
 
 ### 1. ???
 
-The queen of hadal zone
+The queen of hadal zone. Ancient being that existed long before mermaids appeared
 
 ### 2. Bronya
 
