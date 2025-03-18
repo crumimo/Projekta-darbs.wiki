@@ -58,7 +58,7 @@ words that can be found in this area
 * Dew + Gust = accelerates player movement
 
 
-## 3. Hadal zone
+## 3. Abyss
 
 Lightless bottom of the river filled with remains of creatures. Constant snowfall of small organic remain particles. 
 
@@ -73,7 +73,7 @@ words that can be found in this area
 * Teeth + Paralysis = 
 * Wisp + Paralysis = flashbang that stuns or scares all enemies around player(large radius)
 
-## 4. Underwater Palace
+## 4. Palace Ruins
 
 Ruins of underwater civilization. Full of different traps
 
