@@ -21,7 +21,11 @@ A lonely mermaid who likes to enter altered state of mind using underwater plant
 
 An expert in songwriting and magic, knows a lot about meaning of words
 
-### 3. Zuri
+### 3. Vesna
+
+Companion of Albina, lives in the same area as her
+
+### 4. Zuri
 
 A gardener and beekeeper. He can give player tips about plants
 
