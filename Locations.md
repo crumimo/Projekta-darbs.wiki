@@ -50,12 +50,12 @@ words that can be found in this area
 
 //Vine, Dew, Gust or Impulse, Bloom//
 
-* Bloom + Gust = talk with NPC
-* Bloom + Vine = accelerates growth of different plants*
-* Bloom + Dew = grows a shield around player. The shield could cover the character from the enemy. With it, the enemy can't see him.
+* Bloom + Gust = Whispering Petals - talk with NPC
+* Bloom + Vine = Verdant Surge - accelerates growth of different plants*
+* Bloom + Dew = Flourishing Veil - grows a shield around player. The shield could cover the character from the enemy. With it, the enemy can't see him.
 * Gust + Vine = 
 * Vine + Dew = 
-* Dew + Gust = accelerates player movement
+* Dew + Gust = Gale Stride - accelerates player movement
 
 
 ## 3. Abyss
