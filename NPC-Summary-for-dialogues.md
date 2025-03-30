@@ -20,6 +20,7 @@ One of the sharks also might teach about meaning of word Lull, but idk which one
 Lonely and tired mermaid with paralyzed tail, and a corpse of her partner sitting next to her. They both came here from the Abyss long time ago, to gather valuable resources but were attack by local wildlife. Unable to move, she's stuck here
 
 Attitude towards Nereida - Neutral, will gladly answer all questions and will not ask to help her.
+
 	Player can learn from her about:
 
 		-How to return back home (Player has to gather three parts of the key, Maya will give the first part).
@@ -35,6 +36,7 @@ Attitude towards Nereida - Neutral, will gladly answer all questions and will no
 Salamander like creature living alone in the seashell house. Even though they read a lot of literature, they prefer to use simple phrases or just random noises. 
 
 Attitude towards Nereida - Vekh isn't happy about MC entering their house, so they'll only answer her questions. But at the same time they're a bit surprised to see mermaid there.
+
 	Player can learn from them about:
 
 		- Meaning of word Mist (something about hiding things).
