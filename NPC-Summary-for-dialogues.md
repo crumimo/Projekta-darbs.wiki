@@ -2,13 +2,13 @@
 
 Just a cute shark trying it's best to survive
 
-	Multiple sharks in tutorial zone:
-		1st one Teaches about controls
-		2nd one Teaches about collecting words (regular words and interactable objects that can give words)
-		3rd one Warns about enemies and how to deal with them
-		4th one Gives hints to use songs to talk with other npcs
+Multiple sharks in tutorial zone:
+	1st one Teaches about controls
+	2nd one Teaches about collecting words (regular words and interactable objects that can give words)
+	3rd one Warns about enemies and how to deal with them
+	4th one Gives hints to use songs to talk with other npcs
 
-		One of the sharks also might teach about meaning of word Lull, but idk which one
+	One of the sharks also might teach about meaning of word Lull, but idk which one
 
 2. Maya
 
