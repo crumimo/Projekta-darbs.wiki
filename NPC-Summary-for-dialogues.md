@@ -21,6 +21,7 @@ Lonely and tired mermaid with paralyzed tail, and a corpse of her partner sittin
 
 Attitude towards Nereida - Neutral, will gladly answer all questions and will not ask to help her.
 	Player can learn from her about:
+
 		-How to return back home (Player has to gather three parts of the key, Maya will give the first part).
 
 		-Why is she wounded, and who is that next to her.
@@ -35,6 +36,7 @@ Salamander like creature living alone in the seashell house. Even though they re
 
 Attitude towards Nereida - Vekh isn't happy about MC entering their house, so they'll only answer her questions. But at the same time they're a bit surprised to see mermaid there.
 	Player can learn from them about:
+
 		- Meaning of word Mist (something about hiding things).
 
 		- Meaning of word Drift (something about moving forward slowly and being unstoppable).
