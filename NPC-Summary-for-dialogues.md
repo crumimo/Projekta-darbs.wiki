@@ -3,10 +3,15 @@
 Just a cute shark trying it's best to survive.
 
 Multiple sharks in tutorial zone:
+
 	1st one Teaches about controls.
+
 	2nd one Teaches about collecting words (regular words and interactable objects that can give words).
+
 	3rd one Warns about enemies and how to deal with them.
+
 	4th one Gives hints to use songs to talk with other npcs.
+
 
 One of the sharks also might teach about meaning of word Lull, but idk which one.
 
@@ -17,7 +22,9 @@ Lonely and tired mermaid with paralyzed tail, and a corpse of her partner sittin
 Attitude towards Nereida - Neutral, will gladly answer all questions and will not ask to help her.
 	Player can learn from her about:
 		-How to return back home (Player has to gather three parts of the key, Maya will give the first part).
+
 		-Why is she wounded, and who is that next to her.
+
 		-Meaning of word Thorn* (something about pain).
 
 *Meanings of words could be similar to poetry - mysterious and beautiful.
@@ -29,5 +36,7 @@ Salamander like creature living alone in the seashell house. Even though they re
 Attitude towards Nereida - Vekh isn't happy about MC entering their house, so they'll only answer her questions. But at the same time they're a bit surprised to see mermaid there.
 	Player can learn from them about:
 		- Meaning of word Mist (something about hiding things).
+
 		- Meaning of word Drift (something about moving forward slowly and being unstoppable).
+
 		- why Vekh is so grumpy (they'll just ignore and will kick player out).
