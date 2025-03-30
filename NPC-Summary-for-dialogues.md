@@ -8,7 +8,7 @@ Multiple sharks in tutorial zone:
 	3rd one Warns about enemies and how to deal with them
 	4th one Gives hints to use songs to talk with other npcs
 
-	One of the sharks also might teach about meaning of word Lull, but idk which one
+One of the sharks also might teach about meaning of word Lull, but idk which one
 
 2. Maya
 
