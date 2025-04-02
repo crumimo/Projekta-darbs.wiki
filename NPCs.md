@@ -1,5 +1,5 @@
 # Silver Forest
-### 1. Friendly shark 
+### 1. Friendly shark - Blanka
 C4 - E4 - G4 - A4 - D5
 
 Teaches player about basics of gameplay
