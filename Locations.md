@@ -51,10 +51,10 @@ words that can be found in this area
 //Vine, Dew, Gust or Impulse, Bloom//
 
 * Bloom + Gust = Whispering Petals - talk with NPC
-* Bloom + Vine = Verdant Surge - accelerates growth of different plants*
+* Bloom + Vine = Verdant Surge - accelerates growth of different plants* (possible double obstacle - after using one passage opens and the second is overgrown)
 * Bloom + Dew = Flourishing Veil - grows a shield around player. The shield could cover the character from the enemy. With it, the enemy can't see him.
-* Gust + Vine = 
-* Vine + Dew = 
+* Gust + Vine = (probably a combination to get the fish to give another word)
+* Vine + Dew = (possibly creates an object behind which the player can hide from the enemy)
 * Dew + Gust = Gale Stride - accelerates player movement
 
 
