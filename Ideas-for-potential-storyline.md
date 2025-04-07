@@ -2,13 +2,16 @@
 
 After unknown events, main character find herself outside of her homeland and gets lost in dangerous and long forgotten lands. 
 
-In Silver Forest she meets Maya, a wounded resident from her homeland. She tells that in order to get back home, main character has to open locked gates with a special key (or come up with something more abstract), that has been shattered into three parts. Maya gives main character the first part, since she doesn't need it anymore.
+The only road between Silver Forest and Garden is blocked by massive wall of roots, symbolizing that nobody has used it for a very long time. Nereidas songs are too weak to break it, so she has to find other way to break it. The only living mermaid is Silver Forest, Maya, can help with that by giving special tools to dig a way into Garden. 
 
-In Garden, player finds the gates. Second part of the key is secured with magic seal. In order to open it, player has to use multiple songs (combinations) in correct order. Witch Albina and her companion Vesna can help you with that. 
+In Garden Nereida find out that the passage to Abyss has been sealed with gates. In order to open them, player has to:
 
-In Abyss, The Queen holds third part of key.
+Option 1: With the help of local habitants find out correct sequence of songs to play next to the gate to open it
+Option 2: Find multiple parts of shattered key. Some of them are hidden somewhere, others require to complete small and simple NPC quests (for example Albina might ask to find her companion Vesna, or Zuri will ask to cleanse his garden from parasitic plants)
 
-After collecting all parts of the key, main character can open the gates and after that...
+After opening the gates, player enters the Abyss. 
+
+
 
 (if we have enough time)
 Player enter Palace ruins, final location.
