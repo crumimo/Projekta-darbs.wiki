@@ -23,7 +23,7 @@ Attitude towards Nereida - Neutral, will gladly answer all questions and will no
 
 	Player can learn from her about:
 
-		-How to return back home (Player has to gather three parts of the key, Maya will give the first part).
+		-How to return back home (Maya will give special tools to dig a way into the Garden).
 
 		-Why is she wounded, and who is that next to her.
 
