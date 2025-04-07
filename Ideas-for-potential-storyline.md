@@ -6,7 +6,8 @@ The only road between Silver Forest and Garden is blocked by massive wall of roo
 
 In Garden Nereida find out that the passage to Abyss has been sealed with gates. In order to open them, player has to:
 
-Option 1: With the help of local habitants find out correct sequence of songs to play next to the gate to open it
+Option 1: With the help of local habitants find out correct sequence of songs to play next to the gate to open it.
+
 Option 2: Find multiple parts of shattered key. Some of them are hidden somewhere, others require to complete small and simple NPC quests (for example Albina might ask to find her companion Vesna, or Zuri will ask to cleanse his garden from parasitic plants)
 
 After opening the gates, player enters the Abyss. 
