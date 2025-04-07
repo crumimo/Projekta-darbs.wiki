@@ -1,6 +1,6 @@
 *To give player more motivation to explore this world, there could be a main quest player has to complete*
 
-After unknown events, main character find herself outside of her homeland and gets lost in dangerous and long forgotten lands. 
+After unknown events, main character finds herself outside of her homeland and gets lost in dangerous and long forgotten lands. 
 
 The only road between Silver Forest and Garden is blocked by massive wall of roots, symbolizing that nobody has used it for a very long time. Nereidas songs are too weak to break it, so she has to find other way to break it. The only living mermaid is Silver Forest, Maya, can help with that by giving special tools to dig a way into Garden. 
 
