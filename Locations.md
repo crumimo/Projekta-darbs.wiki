@@ -52,11 +52,11 @@ Lightless bottom of the river filled with remains of creatures. Constant snowfal
 
 words that can be found in this area
 
-//Abyss, Teeth, Wisp, Paralysis, Salt//
+//Void, Teeth, Wisp, Paralysis, Salt//
 
-* Abyss + Teeth = player turns into bloodthirsty animal, during transformation can kill any enemy by touch
-* Abyss + Wisp = creates weak light around player
-* Abyss + Paralysis =
+* Void + Teeth = player turns into bloodthirsty animal, during transformation can kill any enemy by touch
+* Void + Wisp = creates weak light around player
+* Void + Paralysis =
 * Teeth + Wisp = talk with NPC
 * Teeth + Paralysis = 
 * Wisp + Paralysis = flashbang that stuns or scares all enemies around player(large radius)
