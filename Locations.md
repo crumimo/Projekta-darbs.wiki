@@ -28,7 +28,7 @@ If used near an enemy, they immediately notice and kill the player.
 Destroys fragile obstacles, such as vines that cannot be removed with thorns.
 
 * Lull + Thorn → Echoing Roots.
-Allows the player to communicate with other creatures.
+Allows the player to communicate with other creatures. the fishes give other words
 
 ## 2. Garden
 
