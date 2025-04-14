@@ -45,6 +45,19 @@ words that can be found in this area
 * Vine + Dew = Emerald Embrace (possibly creates an object behind which the player can hide from the enemy)
 * Dew + Gust = Gale Stride - accelerates player movement
 
+//Sun, Bloom, Mold,  //
+* Sun + Bloom = Verdant Surge - accelerates growth of different plants*
+* Sun + Mold =  - purifies land from nasty stuff
+* Bloom + Mold = - creates a copy of player, which attracts enemies
+* - talk with NPC
+* - accelerates player movement
+* - grows a plant that gives player words
+
+possible use for Verdant Surge*:
+*double obstacle - after using one passage opens and the second is overgrown.
+*grows a carnivorous plant trap - if enemy or player passes next to it, they will be eaten
+*
+
 
 ## 3. Abyss
 
