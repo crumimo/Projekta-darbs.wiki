@@ -38,12 +38,12 @@ words that can be found in this area
 
 //Mold, Bloom, Sun, Gust//
 
-*gust + bloom =  - grows a plant that gives player words
-*gust + sun = Gale Stride - accelerates player movement
-*gust + mold =  - talk with NPC
-*mold + sun =  - purifies land from nasty stuff (destroys obstacles and destroys weak spots of enemies)
-*sun + bloom = Verdant Surge - accelerates growth of different plants (double obstacles)
-*bloom + mold =  - creates hiding spot for player
+* gust + bloom =  - grows a plant that gives player words
+* gust + sun = Gale Stride - accelerates player movement
+* gust + mold =  - talk with NPC
+* mold + sun =  - purifies land from nasty stuff (destroys obstacles and destroys weak spots of enemies)
+* sun + bloom = Verdant Surge - accelerates growth of different plants (double obstacles)
+* bloom + mold =  - creates hiding spot for player
 
 previous version
 //Vine, Dew, Gust or Impulse, Bloom//
