@@ -56,8 +56,8 @@ previous version
 * Dew + Gust = Gale Stride - accelerates player movement
 
 possible use for Verdant Surge*:
-*double obstacle - after using one passage opens and the second is overgrown.
-*grows a carnivorous plant trap - if enemy or player passes next to it, they will be eaten
+* double obstacle - after using one passage opens and the second is overgrown.
+* grows a carnivorous plant trap - if enemy or player passes next to it, they will be eaten
 
 
 ## 3. Abyss
