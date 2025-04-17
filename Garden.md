@@ -1,8 +1,8 @@
-### Interactions -
+## Interactions -
 
-### Words -
+## Words -
 
-//Vine, Dew, Gust or Impulse, Bloom//
+## //Vine, Dew, Gust or Impulse, Bloom//
 
 Bloom + Gust = Whispering Petals - talk with NPC
 
@@ -16,7 +16,7 @@ Vine + Dew = Emerald Embrace (possibly creates an object behind which the player
 
 Dew + Gust = Gale Stride - accelerates player movement
 
-//Sun, Bloom, Mold, //
+## //Sun, Bloom, Mold, //
 
 Sun + Bloom = Verdant Surge - accelerates growth of different plants*
 
