@@ -42,7 +42,7 @@ words that can be found in this area
 * gust + sun = Gale Stride - accelerates player movement
 * gust + mold = Echo Veil - talk with NPC
 * mold + sun = Pureflare - purifies land from nasty stuff (destroys obstacles and weak spots of enemies)
-* sun + bloom = Verdant Surge - accelerates growth of different plants (double obstacles)
+* sun + bloom = Verdant Surge - accelerates growth of different plants (double obstacles), cleans polluted water.
 * bloom + mold = Hollow Nest - creates hiding spot for player
 
 previous version
