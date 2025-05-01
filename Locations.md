@@ -38,7 +38,7 @@ words that can be found in this area
 
 //Mold, Bloom, Sun, Gust//
 
-* gust + bloom = Whisperseed - grows a plant that gives player words. destroys weak spots of enemies
+* gust + bloom = Whisperseed - grows a plant that gives player words. destroys weak spots of everseeing enemies
 * gust + sun = Gale Stride - accelerates player movement
 * gust + mold = Echo Veil - talk with NPC
 * mold + sun = Pureflare - purifies land from nasty stuff (destroys obstacles and weak spots of enemies)
@@ -56,7 +56,7 @@ previous version
 * Dew + Gust = Gale Stride - accelerates player movement
 
 possible use for Verdant Surge*:
-* double obstacle - after using one passage opens and the second is overgrown.
+* double obstacle - after using one passage opens and the second is overgrown
 * grows a carnivorous plant trap - if enemy or player passes next to it, they will be eaten
 
 
