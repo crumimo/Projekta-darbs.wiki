@@ -45,16 +45,6 @@ words that can be found in this area
 * sun + bloom = Verdant Surge - accelerates growth of different plants (double obstacles), cleans polluted water.
 * bloom + mold = Hollow Nest - creates hiding spot for player
 
-previous version
-//Vine, Dew, Gust or Impulse, Bloom//
-
-* Bloom + Gust = Whispering Petals - talk with NPC
-* Bloom + Vine = Verdant Surge - accelerates growth of different plants* (possible double obstacle - after using one passage opens and the second is overgrown)
-* Bloom + Dew = Flourishing Veil - grows a shield around player. The shield could cover the character from the enemy. With it, the enemy can't see him.
-* Gust + Vine = Zephyr Snare (probably a combination to get the fish to give another word)
-* Vine + Dew = Emerald Embrace (possibly creates an object behind which the player can hide from the enemy)
-* Dew + Gust = Gale Stride - accelerates player movement
-
 possible use for Verdant Surge*:
 * double obstacle - after using one passage opens and the second is overgrown
 * grows a carnivorous plant trap - if enemy or player passes next to it, they will be eaten
