@@ -8,7 +8,7 @@
 ### 2. image - black/white, Giant figure holds Nereida in their arms
 
 - "Don't be afraid little one"
-- "I'm nothing more than a husk now, just like you"
+- "I can help you, but in exchange, you'll have to also help me"
 - "These lands rejected me"
 - "Maybe, they will accept you"
 - "But at first, accept this gift from me"
