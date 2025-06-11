@@ -2,7 +2,7 @@ Events of "Nereida" happens in lands called - Bygone Basin
 
 Who is Nereida and her parents????
 
-Nereida is a regular mermaid, but at the same time she is the first mermaid in many years who entered Bygone Basin from outside. Her parents are two large mermaids, living in a fancy hut, made from different black and golden plants.  
+Nereida was born after her previous self drowns. Memories from her previous life still remains, that's why she thinks that she can het back home to parents
 
 How the hell Nereida entered Bygone Basin???
 
