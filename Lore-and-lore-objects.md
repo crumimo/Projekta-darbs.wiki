@@ -2,7 +2,7 @@ Events of "Nereida" happens in lands called - Bygone Basin
 
 Who is Nereida and her parents????
 
-Nereida was born after her previous self drowns. Memories from her previous life still remains, that's why she thinks that she can het back home to parents
+Nereida was born after her previous self drowned. Memories from her previous life still remains, that's why she thinks that she can het back home to parents
 
 How the hell Nereida entered Bygone Basin???
 
